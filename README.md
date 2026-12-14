@@ -5,7 +5,9 @@
 </p>
 
 A complete data science project that predicts whether a **loan will be approved or not** from the details of the applicant (income, loan amount, credit history, property area ...).
-The project goes through every step: data cleaning, EDA, feature selection, training and comparing 5 machine learning models, hyperparameter tuning, and finally a **Streamlit web app on localhost**.
+The project goes through every step: data cleaning, EDA, feature selection, training and comparing 5 machine learning models, hyperparameter tuning, and finally a **Streamlit web app**.
+
+🌐 **Live App:** [loan-approval-prediction-gnnvstunn29jbiydveh5gl.streamlit.app](https://loan-approval-prediction-gnnvstunn29jbiydveh5gl.streamlit.app/)
 
 ---
 
