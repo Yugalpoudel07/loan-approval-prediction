@@ -14,6 +14,7 @@ Run with:
   streamlit run app.py
 """
 
+import os
 import pickle
 import pandas as pd
 import streamlit as st
@@ -26,10 +27,15 @@ st.write("Fill in the details of the applicant and click **Predict**.")
 
 
 # ── Load the saved model and scaler ───────────────────────────────────────────
-with open("model.pkl", "rb") as f:
+# the folder where this app.py file is
+# (Streamlit Cloud runs the app from the main repo folder, not from app/,
+#  so we build the full path to the .pkl files)
+APP_FOLDER = os.path.dirname(os.path.abspath(__file__))
+
+with open(os.path.join(APP_FOLDER, "model.pkl"), "rb") as f:
     model = pickle.load(f)
 
-with open("scaler.pkl", "rb") as f:
+with open(os.path.join(APP_FOLDER, "scaler.pkl"), "rb") as f:
     scaler = pickle.load(f)
 
 
