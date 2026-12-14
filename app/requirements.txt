@@ -1,0 +1,30 @@
+# ==============================================================================
+# Loan Approval Prediction - Python Dependencies
+# ==============================================================================
+# Python version: 3.12 (Anaconda)
+#
+# Install instructions:
+#   python -m venv myenv
+#   myenv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Run the app:
+#   cd app
+#   streamlit run app.py
+# ==============================================================================
+
+# --- Data Handling ---
+pandas==2.2.2
+numpy==1.26.4
+
+# --- Machine Learning ---
+# same version that was used to save model.pkl
+scikit-learn==1.4.2
+
+# --- Web App ---
+streamlit==1.32.0
+
+# --- Notebook only (EDA charts and chi-square test) ---
+matplotlib==3.8.4
+seaborn==0.13.2
+scipy==1.13.1

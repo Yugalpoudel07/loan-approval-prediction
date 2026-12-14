@@ -1,0 +1,22 @@
+# --- Virtual environment ---
+myenv/
+venv/
+.venv/
+env/
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+
+# --- Jupyter checkpoints ---
+.ipynb_checkpoints/
+
+# --- Streamlit local settings ---
+.streamlit/secrets.toml
+
+# --- Office temporary files (when the report is open in Word) ---
+~$*
+
+# --- System files ---
+.DS_Store
+Thumbs.db
