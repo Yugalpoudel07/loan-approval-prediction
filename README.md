@@ -56,7 +56,7 @@ flowchart LR
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.10+ (Anaconda is fine)
+- Python 3.11 to 3.14
 
 ### Setup
 1. Open a terminal in the project folder.
@@ -76,7 +76,11 @@ flowchart LR
    ```
 
 ### Run the notebook (optional)
-Open `notebook.ipynb` in Jupyter and run all cells. It cleans the data, trains the models, saves the charts in `images/` and saves `model.pkl` and `scaler.pkl` in `app/`.
+Install the extra notebook packages first:
+```bash
+pip install matplotlib seaborn scipy jupyter
+```
+Then open `notebook.ipynb` in Jupyter and run all cells. It cleans the data, trains the models, saves the charts in `images/` and saves `model.pkl` and `scaler.pkl` in `app/`.
 
 ### Run the Streamlit app
 1. Go to the app folder:
