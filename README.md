@@ -53,6 +53,12 @@ flowchart LR
 
 **Final model: Decision Tree** (`max_depth=4`, `min_samples_leaf=10`). Expected accuracy on new data is about **80%** (the cross-validation score).
 
+<p align="center">
+  <img src="images/decision_tree.png" alt="Branches of the final Decision Tree" width="100%"/>
+</p>
+
+The tree asks about **Credit_History** first: with a bad credit history every branch ends in N (Not Approved), whatever the income. With a good credit history, the next question is the loan-to-income ratio (loans bigger than about 37 months of income are rejected).
+
 ---
 
 ## 🚀 Getting Started
